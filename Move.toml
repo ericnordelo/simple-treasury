@@ -1,0 +1,9 @@
+[package]
+name = "treasury_demo"
+edition = "2024"
+
+[dependencies]
+openzeppelin_access = { r.mvr = "@openzeppelin-move/access" }
+
+[addresses]
+treasury_demo = "0x0"
